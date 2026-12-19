@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-obsidian: #0B0A09;
+    --bg-parchment-dark: #141210;
+    --bg-surface: #1B1814;
+    --ink-primary: #EAE0D0;
+    --ink-muted: #A99E8D;
+    --brass-gold: #C59B27;
+    --brass-bright: #E0BA53;
+    --burgundy: #7A202E;
+    --emerald-deep: #184A3B;
+  }
+
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background-color: var(--bg-obsidian);
+    color: var(--ink-primary);
+    letter-spacing: 0.01em;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cinzel', Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle dark academia scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12100E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 155, 39, 0.28);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 155, 39, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

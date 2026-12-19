@@ -1,0 +1,6 @@
+{
+  "name": "Biên Niên Sử Hogwarts 1991",
+  "description": "Game nhập vai tương tác AI – Thế giới Phù thủy Hogwarts năm học 1991–1992.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
